@@ -154,7 +154,7 @@ The following tests are written to have predictable branches of different kinds.
 * `test_br_uncond`
 
     * 1 unconditional
-    * 2 taken conditional
+    * 1 taken conditional
 
     ```asm
     1458:       14000001        b       145c <L_target340>
@@ -282,4 +282,4 @@ The following tests aren't written for branches but may be use to identify irrel
 
 # Analysis
 
-Comparing `test_br_taken` and `test_br_nottaken` it seems that `144` is a branch taken count.
+Comparing `test_br_taken` and `test_br_nottaken` it seems that `144` is a branch taken count. Assuming there's a total count of branches, only `141` is consistent with it.
