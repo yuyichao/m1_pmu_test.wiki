@@ -1,11 +1,13 @@
+# Tests
+
 The following tests are written to have predictable branches of different kinds.
 
 * `test_br_call`
 
-    1 unconditional branch
-    1 taken conditional branch
-    1 call
-    1 ret
+    * 1 unconditional branch
+    * 1 taken conditional branch
+    * 1 call
+    * 1 ret
 
     ```asm
     1458:       94000002        bl      1460 <L_func340>
@@ -33,8 +35,8 @@ The following tests are written to have predictable branches of different kinds.
 
 * `test_br_call_noret`
 
-    1 taken conditional branch
-    1 call
+    * 1 taken conditional branch
+    * 1 call
 
     ```asm
     1458:       94000001        bl      145c <L_func340>
@@ -59,10 +61,10 @@ The following tests are written to have predictable branches of different kinds.
 
 * `test_br_indirect`
 
-    1 taken conditional
-    1 indirect (branch to register)
-    1 call
-    1 ret
+    * 1 taken conditional
+    * 1 indirect (branch to register)
+    * 1 call
+    * 1 ret
 
     ```asm
     1488:       11000442        add     w2, w2, #0x1
@@ -98,8 +100,8 @@ The following tests are written to have predictable branches of different kinds.
 
 * `test_br_nottaken`
 
-    1 not taken conditional
-    1 taken conditional
+    * 1 not taken conditional
+    * 1 taken conditional
 
     ```asm
     1460:       eb02007f        cmp     x3, x2
@@ -125,7 +127,7 @@ The following tests are written to have predictable branches of different kinds.
 
 * `test_br_taken`
 
-    2 taken conditional
+    * 2 taken conditional
 
     ```asm
     1458:       eb02005f        cmp     x2, x2
@@ -151,8 +153,8 @@ The following tests are written to have predictable branches of different kinds.
 
 * `test_br_uncond`
 
-    1 unconditional
-    2 taken conditional
+    * 1 unconditional
+    * 2 taken conditional
 
     ```asm
     1458:       14000001        b       145c <L_target340>
@@ -179,7 +181,7 @@ The following tests aren't written for branches but may be use to identify irrel
 
 * `test_lnsn`
 
-    1 taken conditional
+    * 1 taken conditional
 
     ```asm
     1460:       f9400283        ldr     x3, [x20]
@@ -204,7 +206,7 @@ The following tests aren't written for branches but may be use to identify irrel
 
 * `test_lnsx`
 
-    1 taken conditional
+    * 1 taken conditional
 
     ```asm
     1460:       f9400264        ldr     x4, [x19]
@@ -229,7 +231,7 @@ The following tests aren't written for branches but may be use to identify irrel
 
 * `test_lxsn`
 
-    1 taken conditional
+    * 1 taken conditional
 
     ```asm
     1460:       c85f7e83        ldxr    x3, [x20]
@@ -254,7 +256,7 @@ The following tests aren't written for branches but may be use to identify irrel
 
 * `test_lxsx`
 
-    1 taken conditional
+    * 1 taken conditional
 
     ```asm
     1460:       c85f7e64        ldxr    x4, [x19]
@@ -276,3 +278,8 @@ The following tests aren't written for branches but may be use to identify irrel
     |151|2|
     |159|1|
     |239|1|
+
+
+# Analysis
+
+Comparing `test_br_taken` and `test_br_nottaken` it seems that `144` is a branch taken count.
