@@ -10,10 +10,10 @@ The mean and variance of the count for each loop count is computed and fits to t
 |---|----|----|
 |100|??|1 when exclusive store without exclusive load on firestorm, 0 on icestorm|
 |141|total branch||
-|142|call|need to check for `blr`|
+|142|call|`bl` and `blr`|
 |143|`ret`|
 |144|branch taken||
-|147|indirect branch|need to check for `blr`|
+|147|indirect branch|`br` and `blr`|
 |148|cond branch?|same with 159 so far|
 |149|either total load/store|see 150|
 |150|either total load/store|see 149|
