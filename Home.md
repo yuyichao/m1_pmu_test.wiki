@@ -8,12 +8,19 @@ The mean and variance of the count for each loop count is computed and fits to t
 
 |evt|name|note|
 |---|----|----|
+|100|??|1 when exclusive store without exclusive load on firestorm, 0 on icestorm|
 |141|total branch||
 |142|call|need to check for `blr`|
 |143|`ret`|
 |144|branch taken||
 |147|indirect branch|need to check for `blr`|
 |148|cond branch?|same with 159 so far|
+|149|either total load/store|see 150|
+|150|either total load/store|see 149|
 |151|count of certain instructions?|`add`, `cmp`, `adrp`|
+|155|total memory access?|see 237|
 |159|cond branch?|same with 148 so far|
+|179|exclusive access success||
+|180|exclusive access failed||
+|237|total memory access?|see 155|
 |239|count of certain instructions?|`add`, `adrp`|
