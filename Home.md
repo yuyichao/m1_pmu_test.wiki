@@ -15,8 +15,8 @@ The mean and variance of the count for each loop count is computed and fits to t
 |144|branch taken||
 |147|indirect branch|`br` and `blr`|
 |148|cond branch?|same with 159 so far|
-|149|either total load/store|see 150|
-|150|either total load/store|see 149|
+|149|total load||
+|150|total store||
 |151|count of certain instructions?|`add`, `cmp`, `adrp`|
 |155|total memory access?|same with 237 so far|
 |159|cond branch?|same with 148 so far|
