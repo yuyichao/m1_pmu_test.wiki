@@ -18,9 +18,9 @@ The mean and variance of the count for each loop count is computed and fits to t
 |149|either total load/store|see 150|
 |150|either total load/store|see 149|
 |151|count of certain instructions?|`add`, `cmp`, `adrp`|
-|155|total memory access?|see 237|
+|155|total memory access?|same with 237 so far|
 |159|cond branch?|same with 148 so far|
 |179|exclusive access success||
 |180|exclusive access failed||
-|237|total memory access?|see 155|
+|237|total memory access?|same with 155 so far|
 |239|count of certain instructions?|`add`, `adrp`|
