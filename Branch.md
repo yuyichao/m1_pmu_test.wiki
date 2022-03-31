@@ -18,6 +18,19 @@ The following tests are written to have predictable branches of different kinds.
     146c:       54ffff61        b.ne    1458  // b.any
     ```
 
+    Non trivial count per loop (result on icestorm identical to firestorm)
+    |evt|count|
+    |---|-----|
+    |141|4|
+    |142|1|
+    |143|1|
+    |144|4|
+    |147|0|
+    |148|1|
+    |151|2|
+    |159|1|
+    |239|1|
+
 * `test_br_call_noret`
 
     1 taken conditional branch
@@ -30,6 +43,19 @@ The following tests are written to have predictable branches of different kinds.
     1460:       6b13003f        cmp     w1, w19
     1464:       54ffffa1        b.ne    1458  // b.any
     ```
+
+    Non trivial count per loop (result on icestorm identical to firestorm)
+    |evt|count|
+    |---|-----|
+    |141|2|
+    |142|2|
+    |143|0|
+    |144|2|
+    |147|0|
+    |148|1|
+    |151|2|
+    |159|1|
+    |239|1|
 
 * `test_br_indirect`
 
@@ -57,6 +83,19 @@ The following tests are written to have predictable branches of different kinds.
     1284:       d65f03c0        ret
     ```
 
+    Non trivial count per loop (result on icestorm identical to firestorm)
+    |evt|count|
+    |---|-----|
+    |141|4|
+    |142|1|
+    |143|1|
+    |144|4|
+    |147|1|
+    |148|1|
+    |151|6|
+    |159|1|
+    |239|5|
+
 * `test_br_nottaken`
 
     1 not taken conditional
@@ -71,6 +110,19 @@ The following tests are written to have predictable branches of different kinds.
     1470:       54ffff81        b.ne    1460  // b.any
     ```
 
+    Non trivial count per loop (result on icestorm identical to firestorm)
+    |evt|count|
+    |---|-----|
+    |141|2|
+    |142|0|
+    |143|0|
+    |144|1|
+    |147|0|
+    |148|2|
+    |151|3|
+    |159|2|
+    |239|1|
+
 * `test_br_taken`
 
     2 taken conditional
@@ -84,6 +136,19 @@ The following tests are written to have predictable branches of different kinds.
     1468:       54ffff81        b.ne    1458  // b.any
     ```
 
+    Non trivial count per loop (result on icestorm identical to firestorm)
+    |evt|count|
+    |---|-----|
+    |141|2|
+    |142|0|
+    |143|0|
+    |144|2|
+    |147|0|
+    |148|2|
+    |151|3|
+    |159|2|
+    |239|1|
+
 * `test_br_uncond`
 
     1 unconditional
@@ -96,6 +161,19 @@ The following tests are written to have predictable branches of different kinds.
     1460:       6b13003f        cmp     w1, w19
     1464:       54ffffa1        b.ne    1458  // b.any
     ```
+
+    Non trivial count per loop (result on icestorm identical to firestorm)
+    |evt|count|
+    |---|-----|
+    |141|2|
+    |142|0|
+    |143|0|
+    |144|2|
+    |147|0|
+    |148|1|
+    |151|2|
+    |159|1|
+    |239|1|
 
 The following tests aren't written for branches but may be use to identify irrelevant counters
 
@@ -111,6 +189,19 @@ The following tests aren't written for branches but may be use to identify irrel
     1470:       54ffff81        b.ne    1460  // b.any
     ```
 
+    Non trivial count per loop (result on icestorm identical to firestorm, also only ones that are non-trivial for the branch tests)
+    |evt|count|
+    |---|-----|
+    |141|1|
+    |142|0|
+    |143|0|
+    |144|1|
+    |147|0|
+    |148|1|
+    |151|2|
+    |159|1|
+    |239|1|
+
 * `test_lnsx`
 
     1 taken conditional
@@ -122,6 +213,19 @@ The following tests aren't written for branches but may be use to identify irrel
     146c:       6b14003f        cmp     w1, w20
     1470:       54ffff81        b.ne    1460  // b.any
     ```
+
+    Non trivial count per loop (result on icestorm identical to firestorm, also only ones that are non-trivial for the branch tests)
+    |evt|count|
+    |---|-----|
+    |141|1|
+    |142|0|
+    |143|0|
+    |144|1|
+    |147|0|
+    |148|1|
+    |151|2|
+    |159|1|
+    |239|1|
 
 * `test_lxsn`
 
@@ -135,6 +239,19 @@ The following tests aren't written for branches but may be use to identify irrel
     1470:       54ffff81        b.ne    1460  // b.any
     ```
 
+    Non trivial count per loop (result on icestorm identical to firestorm, also only ones that are non-trivial for the branch tests)
+    |evt|count|
+    |---|-----|
+    |141|1|
+    |142|0|
+    |143|0|
+    |144|1|
+    |147|0|
+    |148|1|
+    |151|2|
+    |159|1|
+    |239|1|
+
 * `test_lxsx`
 
     1 taken conditional
@@ -146,3 +263,16 @@ The following tests aren't written for branches but may be use to identify irrel
     146c:       6b14003f        cmp     w1, w20
     1470:       54ffff81        b.ne    1460  // b.any
     ```
+
+    Non trivial count per loop (result on icestorm identical to firestorm, also only ones that are non-trivial for the branch tests)
+    |evt|count|
+    |---|-----|
+    |141|1|
+    |142|0|
+    |143|0|
+    |144|1|
+    |147|0|
+    |148|1|
+    |151|2|
+    |159|1|
+    |239|1|
