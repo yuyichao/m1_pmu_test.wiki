@@ -1,0 +1,1 @@
+Counters that shows the same value over thousands of runs.
