@@ -3,3 +3,17 @@ Welcome to the m1_pmu_test wiki!
 # General data processing methods
 For each test, I run it for 1, 100, 10000 and 1000000 loops and repeat 1000 times.
 The mean and variance of the count for each loop count is computed and fits to the loop count as a linear function. This allow us to identify the stable vs unstable counters as well as the count per loop.
+
+# Results so far
+
+|evt|name|note|
+|---|----|----|
+|141|total branch||
+|142|call|need to check for `blr`|
+|143|`ret`|
+|144|branch taken||
+|147|indirect branch|need to check for `blr`|
+|148|cond branch?|same with 159 so far|
+|151|count of certain instructions?|`add`, `cmp`, `adrp`|
+|159|cond branch?|same with 148 so far|
+|239|count of certain instructions?|`add`, `adrp`|
