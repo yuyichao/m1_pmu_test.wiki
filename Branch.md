@@ -50,7 +50,7 @@ The following tests are written to have predictable branches of different kinds.
     |evt|count|
     |---|-----|
     |141|2|
-    |142|2|
+    |142|1|
     |143|0|
     |144|2|
     |147|0|
