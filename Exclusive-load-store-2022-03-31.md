@@ -86,3 +86,11 @@ Create different combinations of exclusive and non-exclusive loads and stores
     |179|1|1|
     |180|0|0|
     |237|2|2|
+
+# Analysis
+
+`100` shows a different count on the firestorm when we issue a store exclusive without a matching load exclusive so I assume it may be due to the P core being confused by our code in some way.
+
+`149`, `150`, `155` and `237` are all the same for all the tests so I assume they are for general memory access where `149` and `150` looks more like load/store count and `155`/`237` both looks like total memory access count.
+
+`179` and `180` seems to be the interesting one. `179` seems like exclusive access success whereas `180` looks like exclusive access failed.
