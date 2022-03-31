@@ -19,7 +19,7 @@ Counters that shows the same value over thousands of runs. Only the ones that ha
 |237|
 |239|
 
-The following counters are independent of the loop count for all the current tests.
+The following counters are stable but also independent of the loop count for all the current tests.
 
 |event id|
 |--------|
