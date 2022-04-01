@@ -47,3 +47,5 @@ All 5 seems to be recording some kind of prediction misses.
 * `203` matches the expected total branch miss count.
 * `198` and `206` matches the expected branch target miss count.
 * `197` and `205` matches the expected branch condition miss count.
+
+From the non-trivial-per-loop counters that didn't change between the two, both `1` and `140` seems to be consistent with total instructions count.
