@@ -22,5 +22,10 @@ The mean and variance of the count for each loop count is computed and fits to t
 |159|cond branch?|same with 148 so far|
 |179|exclusive access success||
 |180|exclusive access failed||
+|197|branch condition miss?|also 205|
+|198|branch target miss?|also 206|
+|203|total branch miss||
+|205|branch condition miss?|also 197|
+|206|branch target miss?|also 198|
 |237|total memory access?|same with 155 so far|
 |239|count of certain instructions?|`add`, `adrp`|
