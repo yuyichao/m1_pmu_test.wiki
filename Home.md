@@ -20,6 +20,8 @@ The mean and variance of the count for each loop count is computed and fits to t
 |149|total gp reg load instructions||
 |150|total gp reg store instructions||
 |151|count of certain instructions?|`add`, `cmp`, `adrp`|
+|152|total fp reg load instructions||
+|153|total fp reg store instructions||
 |155|total memory access instructions||
 |159|cond branch?|same with 148 so far|
 |179|exclusive access success||
@@ -29,5 +31,6 @@ The mean and variance of the count for each loop count is computed and fits to t
 |203|total branch miss||
 |205|branch condition miss?|also 197|
 |206|branch target miss?|also 198|
-|237|count of certain memory access instructions|gp reg memory access + ?|
+|237|count of certain memory access instructions?|gp reg memory access, 2 for `stp` and `ldp` of 128bit fp element, 1 for `stp` of 32/64bits fp element, 2 on icestorm, 1 on firestorm for `ldp` of 32/64bits fp element|
+|238|count of certain fp memory access instructions?|`stp` of 32/64bits fp element, (firestorm only:) `ldp` of 32/64bits fp element|
 |239|count of certain instructions?|`add`, `adrp`|
