@@ -20,7 +20,7 @@ The mean and variance of the count for each loop count is computed and fits to t
 |149|total gp reg load instructions||
 |150|total gp reg store instructions||
 |151|count of certain instructions?|`add`, `cmp`, `adrp`|
-|155|total memory access instructions?|same with 237 so far|
+|155|total memory access instructions||
 |159|cond branch?|same with 148 so far|
 |179|exclusive access success||
 |180|exclusive access failed||
@@ -29,5 +29,5 @@ The mean and variance of the count for each loop count is computed and fits to t
 |203|total branch miss||
 |205|branch condition miss?|also 197|
 |206|branch target miss?|also 198|
-|237|total memory access instructions?|same with 155 so far|
+|237|count of certain memory access instructions|gp reg memory access + ?|
 |239|count of certain instructions?|`add`, `adrp`|
