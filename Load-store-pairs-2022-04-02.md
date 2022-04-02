@@ -47,6 +47,51 @@ See if different kinds of load/store are counted differently. Mainly focusing on
     146c:       54ffffa1        b.ne    1460  // b.any
     ```
 
+* `test_load_pair_fp64`
+
+    ```asm
+    1460:       6d400440        ldp     d0, d1, [x2]
+    1464:       11000421        add     w1, w1, #0x1
+    1468:       6b13003f        cmp     w1, w19
+    146c:       54ffffa1        b.ne    1460  // b.any
+    ```
+
+* `test_load_pair_fp128`
+
+    ```asm
+    1460:       ad400440        ldp     q0, q1, [x2]
+    1464:       11000421        add     w1, w1, #0x1
+    1468:       6b13003f        cmp     w1, w19
+    146c:       54ffffa1        b.ne    1460  // b.any
+    ```
+
+* `test_store_pair_fp32`
+
+    ```asm
+    1460:       2d000440        stp     s0, s1, [x2]
+    1464:       11000421        add     w1, w1, #0x1
+    1468:       6b13003f        cmp     w1, w19
+    146c:       54ffffa1        b.ne    1460  // b.any
+    ```
+
+* `test_store_pair_fp64`
+
+    ```asm
+    1460:       6d000440        stp     d0, d1, [x2]
+    1464:       11000421        add     w1, w1, #0x1
+    1468:       6b13003f        cmp     w1, w19
+    146c:       54ffffa1        b.ne    1460  // b.any
+    ```
+
+* `test_store_pair_fp128`
+
+    ```asm
+    1460:       ad000440        stp     q0, q1, [x2]
+    1464:       11000421        add     w1, w1, #0x1
+    1468:       6b13003f        cmp     w1, w19
+    146c:       54ffffa1        b.ne    1460  // b.any
+    ```
+
 # Analysis
 
 Load/store pair counts as one in `149`, `150`, `155`, `237`.
