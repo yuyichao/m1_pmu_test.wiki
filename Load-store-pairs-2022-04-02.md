@@ -1,0 +1,66 @@
+# Tests
+
+See if different kinds of load/store are counted differently. Mainly focusing on the stable counters for now.
+
+* `test_load_pair`
+
+    ```asm
+    1460:       a9401043        ldp     x3, x4, [x2]
+    1464:       11000421        add     w1, w1, #0x1
+    1468:       6b13003f        cmp     w1, w19
+    146c:       54ffffa1        b.ne    1460  // b.any
+    ```
+
+* `test_load_pair32`
+
+    ```asm
+    1460:       29401043        ldp     w3, w4, [x2]
+    1464:       11000421        add     w1, w1, #0x1
+    1468:       6b13003f        cmp     w1, w19
+    146c:       54ffffa1        b.ne    1460  // b.any
+    ```
+
+* `test_store_pair`
+
+    ```asm
+    1460:       a9001043        stp     x3, x4, [x2]
+    1464:       11000421        add     w1, w1, #0x1
+    1468:       6b13003f        cmp     w1, w19
+    146c:       54ffffa1        b.ne    1460  // b.any
+    ```
+
+* `test_store_pair32`
+
+    ```asm
+    1460:       29001043        stp     w3, w4, [x2]
+    1464:       11000421        add     w1, w1, #0x1
+    1468:       6b13003f        cmp     w1, w19
+    146c:       54ffffa1        b.ne    1460  // b.any
+    ```
+
+* `test_load_pair_fp32`
+
+    ```asm
+    1460:       2d400440        ldp     s0, s1, [x2]
+    1464:       11000421        add     w1, w1, #0x1
+    1468:       6b13003f        cmp     w1, w19
+    146c:       54ffffa1        b.ne    1460  // b.any
+    ```
+
+# Analysis
+
+Load/store pair counts as one in `149`, `150`, `155`, `237`.
+
+`149` and `150` does not count floating point memory access instructions. `155` does.
+
+Instead `152` is counting floating point loads and `153` is counting floating point stores. (Need to verify with single register store/load).
+
+`237` and `238` is likely also counting some u-arch dependent properties.
+
+On icestorm:
+* `ldp` of all sizes and `stp` of 128bit element size counts as 2 for `237` and 0 for `238`.
+* `stp` of 32bit and 64bit element size counts as 1 for `237` and `238` each.
+
+On firestorm:
+* `ldp` and `stp` of 128bit element size counts as 2 for `237` and 0 for `238`.
+* `ldp` and `stp` of 32bit and 64bit element size counts as 1 for `237` and `238` each.
