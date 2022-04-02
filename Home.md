@@ -17,10 +17,10 @@ The mean and variance of the count for each loop count is computed and fits to t
 |144|branch taken||
 |147|indirect branch|`br` and `blr`|
 |148|cond branch?|same with 159 so far|
-|149|total load||
-|150|total store||
+|149|total load instructions||
+|150|total store instructions||
 |151|count of certain instructions?|`add`, `cmp`, `adrp`|
-|155|total memory access?|same with 237 so far|
+|155|total memory access instructions?|same with 237 so far|
 |159|cond branch?|same with 148 so far|
 |179|exclusive access success||
 |180|exclusive access failed||
@@ -29,5 +29,5 @@ The mean and variance of the count for each loop count is computed and fits to t
 |203|total branch miss||
 |205|branch condition miss?|also 197|
 |206|branch target miss?|also 198|
-|237|total memory access?|same with 155 so far|
+|237|total memory access instructions?|same with 155 so far|
 |239|count of certain instructions?|`add`, `adrp`|
