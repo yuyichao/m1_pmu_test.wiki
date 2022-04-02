@@ -109,3 +109,18 @@ On icestorm:
 On firestorm:
 * `ldp` and `stp` of 128bit element size counts as 2 for `237` and 0 for `238`.
 * `ldp` and `stp` of 32bit and 64bit element size counts as 1 for `237` and `238` each.
+
+
+For counts with less stable values
+
+`103` so far only shows non-zero value from pair gp store on firestorm. The value has significant fluctuation and average to ~0.15-0.18 for both 32bit and 64bit register pair stores.
+
+There are a few other counters that has only shown non-zero values for `stp` on 32/64bit fp elements.
+
+|evt|`stp sn/dn` icestorm|`stp sn/dn` firestorm|note|
+|---|--------------------|---------------------|----|
+|84|1|1|large variance on firestorm|
+|87|1|1||
+|91|4|8|large variance on firestorm|
+|126|1|1||
+|129|2|2||
