@@ -41,3 +41,5 @@ Trying to see if having mismatch between call and return causes any differences.
     ```
 
 The control flow between the two version should be exactly the same, with the only difference being the return from the first "function" done with a branch or a `ret`.
+
+It seems that the CPU is smart enough to figure out everything since there's no difference in performance even when the loop runs only once.
