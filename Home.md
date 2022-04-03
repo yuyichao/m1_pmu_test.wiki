@@ -8,9 +8,9 @@ The mean and variance of the count for each loop count is computed and fits to t
 
 |evt|name|note|
 |---|----|----|
-|1|total instruction?|also 140|
+|1|total instruction most of the time|reads higher values on firestorm in some cases and counts 2 for `ldp wn` instructions|
 |100|??|1 when exclusive store without exclusive load on firestorm, 0 on icestorm|
-|140|total instruction?|also 1|
+|140|total instruction||
 |141|total branch||
 |142|call|`bl` and `blr`|
 |143|`ret`|
