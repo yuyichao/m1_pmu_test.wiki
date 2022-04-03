@@ -124,3 +124,7 @@ There are a few other counters that has only shown non-zero values for `stp` on 
 |91|4|8|large variance on firestorm|
 |126|1|1||
 |129|2|2||
+
+It also seems that `test_load_pair32` is the only one where `1` is different from `140`. In this case, `140` is still consistent with the total number of instructions (4) whereas `1` has a value of 5 instead for both types of cores.
+
+As an aside, on the firestorm, the fixed count for `1` seems to be consistently higher `1` higher than that for icestorm suggesting that there are some other conditions that may cause a difference between the two cores...
