@@ -24,8 +24,8 @@ The mean and variance of the count for each loop count is computed and fits to t
 |153|total fp reg store instructions||
 |155|total memory access instructions||
 |159|cond branch?|same with 148 so far|
-|179|exclusive access success||
-|180|exclusive access failed||
+|179|exclusive access/cas success||
+|180|exclusive access/cas failed||
 |197|branch condition miss?|also 205|
 |198|branch target miss?|also 206|
 |203|total branch miss||
