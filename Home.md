@@ -18,10 +18,10 @@ The mean and variance of the count for each loop count is computed and fits to t
 |11|dTLB L2 miss?|same as 8|
 |100|??|1 when exclusive store without exclusive load on firestorm, 0 on icestorm|
 |140|total instruction||
-|141|total branch||
+|141|total branch|including syscall|
 |142|call|`bl` and `blr`|
 |143|`ret`|
-|144|branch taken||
+|144|branch taken|not including syscall|
 |147|indirect branch|`br` and `blr`|
 |148|cond branch?|same with 159 so far|
 |149|total gp reg load instructions||
