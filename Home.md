@@ -13,7 +13,7 @@ The mean and variance of the count for each loop count is computed and fits to t
 |5|dTLB L1 miss?|same as 193|
 |7|iTLB L2 miss?|same as 10|
 |8|dTLB L2 miss?|same as 11|
-|9|related to TLB L2 miss on P core||
+|9|related to TLB L2 miss on firestorm||
 |10|iTLB L2 miss?|same as 7|
 |11|dTLB L2 miss?|same as 8|
 |100|??|1 when exclusive store without exclusive load on firestorm, 0 on icestorm|
